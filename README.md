@@ -1,5 +1,16 @@
 ## Lernatelier ## 
 
+## 04.12.2026
+ich möchte heute:
+1. Ich möchte meine 4 Interviewfragen für den Hernn Minnig
+2. Ich bewerbe mich bei 3 Unternehmen für eine Prakikumsstelle
+3. Ich rufe 3 Unternehmen telefonisch an um nach einer Praktikumsstelle zu suchen
+
+## Reflexion
+1.
+2.
+3.
+
 ## 27.11.2026
 ich möchte Heute:
 1. Ich bewerbe mich bei 3 Unternehmen für eine Praktikumsstelle
