@@ -7,9 +7,9 @@ ich möchte heute:
 3. Ich rufe 3 Unternehmen telefonisch an um nach einer Praktikumsstelle zu suchen
 
 ### Reflexion
-1.
-2.
-3.
+1. Ziel erreicht
+2. Ziel erreicht
+3. Ziel erreicht
 
 ---
 
