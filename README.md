@@ -6,8 +6,6 @@ ich möchte heute:
 2. Ich bewerbe mich bei 3 Unternehmen für eine Prakikumsstelle
 3. Ich rufe 3 Unternehmen telefonisch an um nach einer Praktikumsstelle zu suchen
 
----
-
 ## Reflexion
 1.
 2.
@@ -18,8 +16,6 @@ ich möchte heute:
 1. Ich bewerbe mich bei 3 Unternehmen für eine Praktikumsstelle
 2. Ich helfe Andrin seinen Oracle Server wieder in Betrieb zu nehmen
 3. Ich teste UMR Code für bugs
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -32,8 +28,6 @@ ich möchte heute:
 2. Ich erstelle ein Logo für UMR
 3. Ich möchte mit einem neuen Projekt beginnen
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht 
@@ -44,8 +38,6 @@ ich möchte heute:
 1. Ich rufe 5 Unternehmen telefonisch an um nach einer Praktikumsstelle zu suchen
 2. Ich erstelle neue Texturen für UMR
 3. Ich refactore meinen Portfolio Websiten Code
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -58,8 +50,6 @@ ich möchte heute:
 2. Ich erstelle neue Texturen für UMR
 3. Agent Dock mit Codex Skills bestücken (Projekt mit Andrin Maag)
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -70,8 +60,6 @@ ich möchte heute:
 1. Ich arbeite weiter an der LB aus dem Modul 324 mit Botond Csereklye.
 2. Ich erstelle neue Texturen für UMR
 3. Ich rufe heute 5 Unternehmen telefonisch an um nach einer Praktikumsstelle zu suchen.
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -84,8 +72,6 @@ ich möchte heute:
 2. Ich schliesse das Projekt Agent_Dock von Andrin Maag und mir ab.
 3. Ich schreibe 2 Bewerbungen an Unternehmen für eine Praktikumsstelle in der Applikationsentwicklung.
 
----
-
 ## Reflexion
 1. Ziel nicht erreicht
 2. Ziel erreicht
@@ -96,8 +82,6 @@ ich möchte heute:
 1. Ich löse die LB aus dem Modul 335 (bzw. ab Teilaufgabe 3 da ich den vorherigen Teil bereits fertig habe).
 2. Andrin Maag und ich testen unser gemeinsames Projekt "Agent Dock" und lösen pipeline Probleme.
 3. Ich schreibe 2-5 Bewerbungen an Unternehmen für eine Praktikumsstelle in der Applikationsentwicklung. 
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -111,8 +95,6 @@ ich möchte heute:
 3. Ich arbeite an meinem 2. Kundenprojekt für MM Transport & Assistance Mitic. weiter.
 4. Für VSW von Botond und mir eine Desktop-App für das Backend der Browsererweiterung erstellen. 
  
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -123,8 +105,6 @@ ich möchte heute:
 ich möchte heute:
 1. Ich erstelle heute 3 schriftliche Bewerbungen und 5 spontane Bewerbungen per Telefonat.
 2. Umsetzung von den neuen glow squid in der UMR mit Andrin Maag
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -137,8 +117,6 @@ ich möchte heute:
 3. Ich arbeite an meinem Kundenprojekt für Aargo Clean GMBH weiter
 4. Ich beginne Heute mit dem schriftlichen Bewerben, 3 Schriftliche Bewerbungen und 3 Spontanbewerbungen per Telefonat.
 5. Einen Schlüssel eines absofort.ch Kurses beim Herr Fiechter beantragen.
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -153,8 +131,6 @@ ich möchte heute:
 2. Mit Andrin Maag, den UMR-Mod Github Stand aktualisieren (neue Funktionen, skins etc)
 3. Bewerbungsunterlagen aktualisieren
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -166,8 +142,6 @@ ich möchte heute:
 2. Heute für das UMR Projekt (Minecraft Mod) ein Squid Modell zeichnen
 3. VSW Cybersecurity Tool mit Botond verbessern (Browser extension ist noch verbuggt und Benutzerfreundlichkeit ist mit improvisierter UI versehen)
 
----
-
 ## Reflexion
 1. Ziel nicht erreicht
 2. Ziel erreicht
@@ -178,8 +152,6 @@ ich möchte heute:
 1. Das Gespräch bezüglich des Projekt Heimatschutzes halten
 2. Mögliche Verbesserungen aufschreiben und dokumentieren
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -188,8 +160,6 @@ ich möchte heute:
 ich möchte heute:
 1. Gespräch mit Mediamatikern durchführen.
 2. Bei meinem privaten Projekt BESP Phase 11 schreiben/entwickeln
-
----
 
 ## Relfexion
 1. Ziel erreicht
@@ -200,8 +170,6 @@ ich möchte heute:
 1. Das VSW Projekt mit Botond Csereklye von Terminalausführung zu einer Browser extension erweitern.
 2. Mein privates Projekt BESP debuggen und mapfixes aus der dokumentierten Phase 9 durchführen.
 3. Mein privates Projekt BESP auf Phase 10 erweitern.
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -216,8 +184,6 @@ ich möchte heute:
 4. Ich möchte mit Botond Csereklye und der Frau Rieder ein Gespräch bezüglich unseren neuen Erkenntnissen über die DEV organisation und ihrer finish-up-a-thon Challenge führen.
 5. Mit Frau Rieder ein Gespräch bezüglich der Referenzpersonenangabe auf den Bewerbungsunterlagen.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -231,8 +197,6 @@ ich möchte heute:
 2. Mit dem Mitschüler Andrin Maag am Projekt UMR (Useless Mobs Reworked) arbeiten (aktualisierte Mobliste bearbeiten, konkreteres im verlaufe des Nachmittags)
 3. An meinem privaten Github Projekt BESP weiter arbeiten (Phase 5.9 und Phase 6 der Dokumentation erledigen)
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -244,8 +208,6 @@ ich möchte heute:
 2. Am Projekt UMR mit Andrin Maag gemeinsam das nächste Mob (genauere Bestimmung nach kurzer Besprechung 13:30) zeichnen und programmieren.
 3. Beta Version meines privaten Projektes CGTC und das Projekt zum Heimatschutz auf meiner Portfolio Webseite erstellen.
 4. Ein Github Repository mit Andrin Maag und mir als Ownern und einer ReadMe Datei einzurichten.
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -259,8 +221,6 @@ ich möchte heute:
 2. Projekt UMR mit Andrin Maag dem "Slime" Mob 3 neue Klassen implementieren: Angriffsmethode , HP, Damage
 3. Meinem privatem Projekt CGTC ein neues Interface mit custom commands implementieren
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -272,8 +232,6 @@ ich möchte heute:
 2. Expertenziele 1725 vom Modul 114 lösen.
 3. Ich möchte Heute die Textur der Shadowbat korrigieren und den Skin des Blue slimes erstellen
 *4.* Ich konnte in der Freizeit eine Art zum übersetzen in die anderen Sprachen können
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -287,8 +245,6 @@ ich möchte heute:
 2. ich werde auf meiner Portfolio Seite eine Übersetzung in verschiedenen Sprachen anbieten (aber nicht hardcodete Varianten suchen!).
 3. ich werde Heute das Nachweis Video für das Modul M114 für den Mittwoch aufnehmen und an Herr Meyer senden.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel nicht erreicht
@@ -301,8 +257,6 @@ ich möchte heute:
 3. Mit dem Mitschüler Andrin Maag das Grundgerüst (also noch ohne Funktionen) auf beiden Geräten einrichten, 
 damit wir unser Projekt der UMR (Useless Mobs Reworked) programmieren.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -313,8 +267,6 @@ ich möchte heute:
 1. Modul 295 nacharbeiten.
 2. Wie man das Grafikprogramm (GIMP) für Animationen verwendet.
 3. Bedienungs Anleitungen austauschen.
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -327,8 +279,6 @@ ich möchte heute:
 2. Bedienungsanleitungen für Grafikprogramm (Aleks) und IDE (Andrin) erstellen.
 3. Mobliste verfeinern.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -340,8 +290,6 @@ ich möchte heute:
 2. Die Mobliste soll mit neuen Funktionen/Verhalten/Items/Interaktionen erweitert werden.
 3. IDE (bestimmen wir im Verlaufe des Unterrichts) soll eingerichtet werden.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -352,8 +300,6 @@ ich möchte heute:
 1. Ich möchte die Beiden Advent of Code challanges vom 19.12.2025 lösen
 2. Ich möchte Heute das "TryHackMe – “Cyber Security 101”" online Zertifikat abschliessen und bestehen (geschätzte Dauer auf etwa 8 Lektionen)
 
----
-
 ## Reflexion 
 1. Ziel erreicht
 2. Ziel nicht erreicht (Fortschritt 40%)
@@ -363,8 +309,6 @@ ich möchte heute:
 1. Ich möchte die Beiden Code of Advent challenges vom 1.12.2025 lösen.
 2. Ich möchte Heute an meiner Portfolio Website weiter arbeiten.
 3. Ich möchte Heute das "Cisco – Introduction to Cybersecurity" online Zertifikat abschliessen und bestehen.
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -377,8 +321,6 @@ ich möchte heute:
 2. Ich möchte an der (Einzelarbeit) AWS LB arbeiten.
 3. Ich möchte die CSS Datei erweitern für die Portfolio Website
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht (weiter aber noch nicht fertig)
@@ -390,8 +332,6 @@ ich möchte heute:
 2. Ich möchte meine Portfolio Website erstellen.
 3. Ich möchte meine Portfolio Website mit einem CSS verbinden.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -402,8 +342,6 @@ ich möchte heute:
 1. Ich muss mein 3D Spielprojekt einstellen da ich über keine Graffikkarte verfüge und das Spiel zu aufwendig auf meinem Gerät laufen würde und beginne mit einer 2D Version.
 2. Ich möchte mein GitHub mit einem weiteren GitHub bestücken.
 3. Ich möchte ein passendes "Tileset" (Grafik bzw. aussehen von einer Palette) finden.
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -417,8 +355,6 @@ ich möchte heute:
 2. Weitere Inseln der Karte hinzufügen.
 3. Die ersten Interaktionen zwischen Spielern und konfigurierten NPC's einrichten (kleiner Dialog zum testen).
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -430,8 +366,6 @@ ich möchte heute:
 2. Bei der Frau Rapisarda eine Besprechung bezüglich der Note im Modul 322 beantragen. (auch eine kurze Besprechung mit Frau Rieder).
 3. Beim Input zur Objektorientierterprogrammierung (OOP) teilnehmen.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -442,8 +376,6 @@ ich möchte heute:
 1. Meine Github Struktur verändern (Das Videospiel bekommt seine eigene Readme Datei bzw wird es vom Rest des Githubs getrennt)
 2. Ich möchte Heute die Hauptinsel (die grösste) Kartengerecht erstellen
 3. Ich möchte die Bewegungen und Kamera (Perspektive und Bewegungen des Spielers) programmiern (Unity läuft über C#)
-
----
 
 ## Relfexion
 1. Ziel nicht erreicht
@@ -457,8 +389,6 @@ ich möchte heute:
 Mir sind ein paar Fehler auf der Insel aufgefallen und ich möchte sie ausbessern.
 3. Ich möchte den zentralen See Kartengerecht erstellen.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel nicht erreicht
@@ -469,8 +399,6 @@ ich möchte heute:
 1. Ich möchte Heute die Hauptinsel (die grösste) Kartengerecht erstellen.
 2. Ich möchte Nachforschungen zu einem "Questsystem" als Unity Erweiterung im Unity Asset Store treiben.
 3. Ich möchte die erste Stadt oder Siedlung der Insel erstellen
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -483,8 +411,6 @@ ich möchte heute:
 2. Diese Liste noch erweitern auf weitere Teile der Karte (bisher ist nur eine Insel mit den Namen versehen).
 3. Spielmenü UX zeichnen.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -495,8 +421,6 @@ ich möchte heute:
 1. Ich möchte die Characktere erweitern (zu den 3 Protagonisten noch Familie und Freunde) schreiben.
 2. Ich möchte diesen neuen Charackteren einwenig Hintergrundgeschichte schreiben.
 3. Ich möchte ein YouTube Tutorial zur UX Grafikerstellung ansehen.
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -509,8 +433,6 @@ ich möchte heute:
 2. Städtenamen für die ersten grössere Städte erstellen.
 3. Geschichte der 3 Protagonisten erweitern.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -522,8 +444,6 @@ ich möchte heute:
 2. Technologien und Methoden zur Landschafts-/Kartenprogrammierung erforschen.
 3. Den Protagonisten beschreiben und eine Hintergrundgeschichte.
 4. Zusatzziel) Crossovers mit Tim Spieluniversum planen
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -540,8 +460,6 @@ ich möchte heute:
 3. Ich möchte Heute auch eine Anforderungsanalyse zu dieser Android-App Idee aufsetzen
 
 [Lernendentypeinschätzung.xlsx](https://github.com/user-attachments/files/21794280/Lernendentypeinschatzung.xlsx)
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -567,8 +485,6 @@ ich möchte heute:
 ## Diese Gewohnheit oder Arbeitsweise hat mir geholfen
 - ... 3 Ziele zu definieren und eine Reflexion zu schreibenng Review_Jahr_1.md…]()
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -579,8 +495,6 @@ ich möchte heute:
 1. Zuerst für das Modul 122 eine Entwicklerdokumentation schreiben
 2. Für das Modul 293 eine "Testseite" programmieren um zu Überprüfen ob mein MockUp so umsetzbar ist.
 3. Dann für das Modul 293 das MockUp verbessern und das Pflichtenheft anpassen
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -593,8 +507,6 @@ ich möchte heute:
 2. MapFlix spielen ausprobieren
 3. Darkmode für meine Website programmieren.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -605,8 +517,6 @@ ich möchte heute:
 1. Funktionalen Header und Navigation (in html datei) programmieren.
 2. Funktionalen Header und Navigation mit CSS stylesheets "verzieren"
 3. MockUp für die Website erstellen
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -619,8 +529,6 @@ ich möchte heute:
 2. Neuer versuch an der Form Datei für das Passwortspiel
 3. Ideen für ein neues gemeinsames Projekt suchen
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel nicht erreicht
@@ -631,8 +539,6 @@ ich möchte heute:
 1. API hinzufügen
 2. Weitere Abfagen erstellen zb mit Emoji
 3. Modul 293 CSS besser kennenlernen
-
----
 
 ## Reflexion
 1. Ziel nicht erreicht (in Forms)
@@ -645,8 +551,6 @@ ich möchte heute:
 2. Weitere Abfagen erstellen zb mit Emoji
 3. Gedanken zu einem neuen gemeinsamen Projekt machen
 
----
-
 ## Reflexion
 1. Ziel nicht erreicht
 2. Ziel nicht erreicht
@@ -657,8 +561,6 @@ ich möchte heute:
 1. Ich möchte den Auftrag 2420 aus dem Modul 106 lösen
 2. Ich möchte den Auftrag 2422 aus dem Modul 106 lösen
 3. Ich möchte den Auftrag 2424 aus dem Modul 106 lösen
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -671,8 +573,6 @@ ich möchte heute:
 2. Am Modul 187 die Auftrag 0715 lösen
 3. Den Auftrag 0715 dokumentieren (bzw. in die Dokumentation integrieren)
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -683,8 +583,6 @@ ich möchte heute:
 1. Am Modul 187 die Dokumentation weiterschreiben
 2. Das korrigierte Passwortspiel mit dem alten vergleichen
 3. Das Passwortspiel weiter schreiben (zusätzliches Spielmaterial in Form von neuen Fragen/Anforderungen)
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -697,8 +595,6 @@ ich möchte heute:
 2. Ich möchte gemeinsam mit Botond das Programmierprojekt (das Passwortspiel) in ein Windows Forms umwandeln.
 3. Ich möchte Heute den Auftrag 0707 aus dem Modul 187 lösen.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -709,8 +605,6 @@ ich möchte heute:
 1. Ich möchte Heute den Auftrag 0704 aus dem Modul 187 lösen.
 2. Windows Forms einrichten und eine Datei erstellen.
 3. Ich möchte gemeinsam mit Botond das Programmierprojekt (das Passwortspiel) in ein Windows Forms umwandeln.
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -723,8 +617,6 @@ ich möchte heute:
 2. Den Auftrag 0702 aus dem Modul 187.
 3. Den Auftrag 0703 aus dem Modul 187.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -735,8 +627,6 @@ ich möchte heute:
 1. YouTube Tutorialvideos zu Windowsforms ansehen.
 2. Eine Anforderungsanalyse für ein Passwort-Ratespiel schreiben.
 3. Eine Projektdokumentation für ein Passwort-Ratespiel schreiben.
-
----
 
 ## Reflexion
 1. Ziel erreicht
@@ -750,8 +640,6 @@ ich möchte heute:
 2. Botond bei seinem Programmier Projekt (beim Pong Spiel) erweitern.
 3. Ideen für ein neues gemeinsames Projektmit Botond sammeln.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -764,8 +652,6 @@ ich möchte heute:
 3. Eine Highscore Anzeige einbauen.
 [Anforderungsanalyse.Projekt 14.02.docx](https://github.com/user-attachments/files/18802164/Anforderungsanalyse.Projekt.14.02.docx)
 [Projektdokumentation.Snake 14.02 .docx](https://github.com/user-attachments/files/18802208/Projektdokumentation.Snake.14.02.docx)
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -802,8 +688,6 @@ ich möchte heute:
 3. Einmalige Existenz der Äpfel auf dem Spielfeld.
 [Anforderungsanalyse Projekt.docx](https://github.com/user-attachments/files/18376648/Anforderungsanalyse.Projekt.docx)
 
----
-
 ## Reflexion
 1. Ziel nicht erreicht
 2. Ziel erreicht
@@ -815,8 +699,6 @@ ich möchte heute:
 2. Eine steuerbare Figur (wie sie in Snake vorkommt) zu programmieren.
 3. Zufällig generierte Äpfel programmieren.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel nicht erreicht
@@ -827,8 +709,6 @@ Ich möchte heute:
 1. GameOver bei Selbstkolision programmieren.
 2. GameOver bei Kolision mit dem Spielfeld programmieren.
 3. Eine steuerbare Figur (wie sie in Snake vorkommt) zu programmieren.
-
----
 
 ## Reflexion
 1. Ziel nicht erreicht
@@ -845,8 +725,6 @@ Ich möchte heute:
 2. Den Auftrag 6991 "Gesamtrepetition" aus dem Modul 162 lösen und korrigieren.
 3. Ein kleines Programmierprojekt (das Spiel "Snake") nach zu programmieren.
 
----
-
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
@@ -857,8 +735,6 @@ Ich möchte heute:
 1. Die PowerPoint Präsentation für das Projekt fertig stellen.
 2. Die PowerPoint Präsentation mit Svanik und Daniel üben.
 3. Ich arbeite am Auftrag 6954 aus dem Modul 162.
-
----
 
 ## Reflexion
 1. Ziel fast (etwa 90%) erreicht
