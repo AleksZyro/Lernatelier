@@ -11,6 +11,8 @@ ich möchte heute:
 2.
 3.
 
+---
+
 ## 27.11.2026
 ich möchte heute:
 1. Ich bewerbe mich bei 3 Unternehmen für eine Praktikumsstelle
@@ -21,6 +23,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel nicht erreicht
 3. Ziel erreicht
+
+---
 
 ## 20.11.2026
 ich möchte heute:
@@ -33,6 +37,8 @@ ich möchte heute:
 2. Ziel erreicht 
 3. Ziel erreicht
 
+---
+
 ## 13.11.2026
 ich möchte heute:
 1. Ich rufe 5 Unternehmen telefonisch an um nach einer Praktikumsstelle zu suchen
@@ -43,6 +49,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 06.11.2026
 ich möchte heute:
@@ -55,6 +63,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 30.10.2026
 ich möchte heute:
 1. Ich arbeite weiter an der LB aus dem Modul 324 mit Botond Csereklye.
@@ -65,6 +75,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 23.10.2026
 ich möchte heute:
@@ -77,6 +89,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 16.10.2026
 ich möchte heute:
 1. Ich löse die LB aus dem Modul 335 (bzw. ab Teilaufgabe 3 da ich den vorherigen Teil bereits fertig habe).
@@ -87,6 +101,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 04.09.2026
 ich möchte heute:
@@ -101,6 +117,8 @@ ich möchte heute:
 3. Ziel erreicht
 4. Ziel erreicht
 
+---
+
 ## 28.08.2026
 ich möchte heute:
 1. Ich erstelle heute 3 schriftliche Bewerbungen und 5 spontane Bewerbungen per Telefonat.
@@ -109,6 +127,8 @@ ich möchte heute:
 ## Reflexion
 1. Ziel erreicht
 2. Ziel erreicht
+
+---
 
 ## 21.08.2026
 ich möchte heute:
@@ -125,6 +145,8 @@ ich möchte heute:
 4. Ziel erreicht
 5. Ziel erreicht
 
+---
+
 ## 14.08.2026
 ich möchte heute:
 1. Portfolio Website mit neustem Stand von Heimatschutz inkl. Kundenfeedback etc
@@ -135,6 +157,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 26.06.2026
 ich möchte heute:
@@ -147,6 +171,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 19.06.2026
 ich möchte heute:
 1. Das Gespräch bezüglich des Projekt Heimatschutzes halten
@@ -156,6 +182,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 
+---
+
 ## 12.06.2026
 ich möchte heute:
 1. Gespräch mit Mediamatikern durchführen.
@@ -164,6 +192,8 @@ ich möchte heute:
 ## Relfexion
 1. Ziel erreicht
 2. Ziel erreicht
+
+---
 
 ## 05.06.2026
 ich möchte heute:
@@ -175,6 +205,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 29.05.2026
 ich möchte heute:
@@ -191,6 +223,8 @@ ich möchte heute:
 4. Ziel erreicht
 5. Ziel erreicht
 
+---
+
 ## 22.05.2026
 ich möchte heute:
 1. Für das Projekt Heimatschutz eine Offerte erstellen 
@@ -201,6 +235,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 13.03.2026
 ich möchte heute:
@@ -215,6 +251,8 @@ ich möchte heute:
 3. Ziel erreicht
 4. Ziel erreicht
 
+---
+
 ## 06.03.2026
 ich möchte heute:
 1. YouTube tutorials zu Java basics ansehen
@@ -225,6 +263,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 27.02.2026
 ich möchte heute:
@@ -239,6 +279,8 @@ ich möchte heute:
 3. Ziel erreicht
 *4.* Ziel erreicht
 
+---
+
 ## 20.02.2026
 ich möchte heute:
 1. ich werde meine Portfolio Website anpassen (Anzahl Projekt-kacheln minimieren) und CSS anpassen.
@@ -249,6 +291,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel nicht erreicht
 3. Ziel erreicht
+
+---
 
 ## 13.02.2026
 ich möchte heute:
@@ -262,6 +306,8 @@ damit wir unser Projekt der UMR (Useless Mobs Reworked) programmieren.
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 23.01.2026
 ich möchte heute:
 1. Modul 295 nacharbeiten.
@@ -272,6 +318,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 16.01.2026
 ich möchte heute:
@@ -284,6 +332,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 09.01.2025
 ich möchte heute:
 1. Das gemeinsame Projekt mit dem Mitschüler Andrin Maag (Minecraft Mod mit dem Namen "Useless Mobs Reworked (UMR)" beginnen) und dazu eine Mobliste erstellen, welche bearbeitet werden soll.
@@ -295,6 +345,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel nicht erreicht
 
+---
+
 ## 19.12.2025
 ich möchte heute:
 1. Ich möchte die Beiden Advent of Code challanges vom 19.12.2025 lösen
@@ -303,6 +355,8 @@ ich möchte heute:
 ## Reflexion 
 1. Ziel erreicht
 2. Ziel nicht erreicht (Fortschritt 40%)
+
+---
 
 ## 12.12.2025
 ich möchte heute:
@@ -315,6 +369,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 28.11.2025
 ich möchte heute:
 1. Ich möchte an der (Partnerarbeit) AWS LB arbeiten.
@@ -325,6 +381,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht (weiter aber noch nicht fertig)
 3. Ziel erreicht
+
+---
 
 ## 21.11.2025
 ich möchte heute:
@@ -337,6 +395,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 14.11.2025
 ich möchte heute:
 1. Ich muss mein 3D Spielprojekt einstellen da ich über keine Graffikkarte verfüge und das Spiel zu aufwendig auf meinem Gerät laufen würde und beginne mit einer 2D Version.
@@ -347,6 +407,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel nicht erreicht
 3. Ziel erreicht
+
+---
 
 ## 07.11.2025
 ich möchte heute:
@@ -360,6 +422,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 31.10.2025
 ich möchte heute:
 1. Meine Github Struktur verändern (Das Videospiel bekommt seine eigene Readme Datei bzw wird es vom Rest des Githubs getrennt)
@@ -371,6 +435,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 24.10.2025
 ich möchte heute:
 1. Meine Github Struktur verändern (Das Videospiel bekommt seine eigene Readme Datei bzw wird es vom Rest des Githubs getrennt)
@@ -381,6 +447,8 @@ ich möchte heute:
 1. Ziel nicht erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 17.10.2025
 ich möchte heute:
@@ -394,6 +462,8 @@ Mir sind ein paar Fehler auf der Insel aufgefallen und ich möchte sie ausbesser
 2. Ziel nicht erreicht
 3. Ziel nicht erreicht
 
+---
+
 ## 19.09.2025
 ich möchte heute:
 1. Ich möchte Heute die Hauptinsel (die grösste) Kartengerecht erstellen.
@@ -405,6 +475,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
  
+---
+
 ## 12.09.2025
 ich möchte heute:
 1. Aktuelle Liste der Namen (für die Städte, Höhlen und Gebirgsketten, Flüsse etc.) zusammentragen in ein Dokument.
@@ -415,6 +487,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 05.09.2025
 ich möchte heute:
@@ -427,6 +501,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 29.08.2025 
 ich möchte heute:
 1. Folgende Unity Elemente herunterladen: Univseral 3D template, built-in: Terrain, Brush,  Unity Assetstore: Lowpoly Environment, Starter Assets-Firstperson, PolyPeople Series, Free pack of medieval weapons, Lowpoly Medieval Skeleton, Excellent RPG Character Mecanim Animation Pack, Pixel Art Gem Pack - Animated
@@ -437,6 +513,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 22.08.2025
 ich möchte heute:
@@ -453,6 +531,8 @@ ich möchte heute:
 <img width="1100" height="600" alt="PrototypMap" src="https://github.com/user-attachments/assets/c7f1f32b-ca4b-4f89-b4e2-a49fd3af2f29" />
 <img width="1100" height="600" alt="PrototypMap2" src="https://github.com/user-attachments/assets/2a7ccbcb-da62-4759-a64c-350afd4418b3" />
 
+---
+
 ## 15.08.2025
 ich möchte heute:
 1. Ich möchte Heute mein neues Projekt bezüglich der Android-App Idee weiterentwickeln
@@ -465,6 +545,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 27.06.2025
 ich möchte heute:
@@ -490,6 +572,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 20.06.2025
 ich möchte heute:
 1. Zuerst für das Modul 122 eine Entwicklerdokumentation schreiben
@@ -500,6 +584,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel nicht erreicht
 3. Ziel erreicht
+
+---
 
 ## 13.06.2025
 ich möchte heute:
@@ -512,6 +598,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel nicht erreicht
 
+---
+
 ## 06.06.2025
 ich möchte heute:
 1. Funktionalen Header und Navigation (in html datei) programmieren.
@@ -522,6 +610,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel (teilweise) erreicht
 3. Ziel erreicht
+
+---
 
 ## 23.05.2025
 ich möchte heute:
@@ -534,6 +624,8 @@ ich möchte heute:
 2. Ziel nicht erreicht
 3. Ziel erreicht
 
+---
+
 ## 16.05.2025
 ich möchte heute:
 1. API hinzufügen
@@ -544,6 +636,8 @@ ich möchte heute:
 1. Ziel nicht erreicht (in Forms)
 2. Ziel nicht erreicht (in Forms)
 3. Ziel erreicht
+
+---
 
 ## 09.05.2025
 ich möchte heute:
@@ -556,6 +650,8 @@ ich möchte heute:
 2. Ziel nicht erreicht
 3. Ziel nicht erreicht
 
+---
+
 ## 02.05.2025
 ich möchte heute:
 1. Ich möchte den Auftrag 2420 aus dem Modul 106 lösen
@@ -566,6 +662,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel nicht erreicht
+
+---
 
 ## 04.04.2025
 ich möchte heute:
@@ -578,6 +676,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 28.03.2025
 ich möchte heute:
 1. Am Modul 187 die Dokumentation weiterschreiben
@@ -588,6 +688,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel nicht erreicht
+
+---
 
 ## 21.02.2025
 ich möchte heute:
@@ -600,6 +702,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 14.03.2025
 ich möchte heute:
 1. Ich möchte Heute den Auftrag 0704 aus dem Modul 187 lösen.
@@ -611,6 +715,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel nicht erreicht
 
+---
+
 ## 07.03.2025
 ich möchte heute:
 1. Den Auftrag 0701 aus dem Modul 187.
@@ -621,6 +727,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 28.02.2025
 ich möchte heute:
@@ -634,6 +742,8 @@ ich möchte heute:
 3. Ziel erreicht
 [Anforderungsanalyse und Projektdokumentation Passwortspiel mit Botond.docx](https://github.com/user-attachments/files/19030176/Anforderungsanalyse.und.Projektdokumentation.Passwortspiel.mit.Botond.docx)
    
+---
+
 ## 21.02.2025
 ich möchte heute:
 1. Botond bei seinem Programmier Projekt (beim Pong Spiel) aushelfen.
@@ -644,6 +754,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziek erreicht
+
+---
 
 ## 14.02.2025
 ich möchte heute:
@@ -656,6 +768,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 24.01.2025
 ich möchte heute:
@@ -670,6 +784,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 17.01.2025
 ich möchte heute:
 1. Eine Projektdokumentation schreiben.
@@ -680,6 +796,8 @@ ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 10.01.2025
 ich möchte heute:
@@ -693,6 +811,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel nicht erreicht
  
+---
+
 ## 20.12.2024
 ich möchte heute:
 1. GameOver bei Selbstkolision programmieren.
@@ -704,6 +824,8 @@ ich möchte heute:
 2. Ziel nicht erreicht
 3. Ziel nicht erreicht
    
+---
+
 ## 13.12.2024
 Ich möchte heute:
 1. GameOver bei Selbstkolision programmieren.
@@ -715,9 +837,13 @@ Ich möchte heute:
 2. Ziel erreicht
 3. Ziel nicht erreicht
 
+---
+
 ## 09.12.2024
 Eigenes Informatikprojekt
 Anforderungsanalyse:![image](https://github.com/user-attachments/assets/2777c466-9706-4cca-88bc-7ae2aa3ab077)
+
+---
 
 ## 06.12.2024
 Ich möchte heute:
@@ -730,6 +856,8 @@ Ich möchte heute:
 2. Ziel erreicht
 3. Ziel teilweise erreicht (ich habe alleine begonnen und habe die Figur und das Spielfeld fertig gestellt)
 
+---
+
 ## 29.11.2024
 Ich möchte heute:
 1. Die PowerPoint Präsentation für das Projekt fertig stellen.
@@ -741,8 +869,12 @@ Ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 22.11.2024
 Ich konnte Heute den Unterricht aufgrund von Krankheit leider nicht besuchen.
+
+---
 
 ## 15.11.2024
 
@@ -756,6 +888,8 @@ ich möchte heute:
 2. Ziel erreicht
 3. Ziel erreicht
 
+---
+
 ## 08.11.2024
 
 Ich möchte heute:
@@ -767,6 +901,8 @@ Ich möchte heute:
 1. Ziel nicht erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 01.11.2024
 
@@ -780,6 +916,8 @@ Ich möchte heute:
 2. Ziel erreicht
 3. Ziel teilweise erreicht
 
+---
+
 ## 25.10.2024
 
 Ich möchte heute:
@@ -791,6 +929,8 @@ Ich möchte heute:
 1. Ziel erreicht
 2. Ziel erreicht
 3. Ziel erreicht
+
+---
 
 ## 18.10.2024
 
@@ -804,6 +944,8 @@ Ich möchte heute:
 2. Ziel nicht verfolgt
 3. Kein Input Heute daher, 6907 wiederholt und 6909 gelöst
 
+---
+
 ## 20.09.2024
 
 Ich möchte heute:
@@ -816,6 +958,8 @@ Ich möchte heute:
 2. Ziel sehr gut erreicht (auch zusätze gemacht)
 3. Ziel nicht verfolgt
 
+---
+
 ## 13.09.2024
 
 Ich möchte heute:
@@ -826,6 +970,8 @@ Ich möchte heute:
 ## Reflexion:
 1-2, Ziele nicht verfolgt und deswegen nicht erreicht
 3. Ziel erreicht
+
+---
 
 ## 06.09.2024
 
@@ -839,6 +985,8 @@ Ich möchte heute:
 2. Sehr gut funktioniert
 3. Sehr gut funktioniert
 
+---
+
 ## 30.08.2024
 
 Ich möchte heute:
@@ -850,6 +998,8 @@ Ich möchte heute:
 1. Okay funktioniert
 2. okay funktioniert
 3. Gut funktioniert 
+
+---
 
 ## 23.08.2024
 
@@ -863,6 +1013,8 @@ Ich möchte heute:
 2. Nicht funktioniert
 3. gut funktioniert
 
+
+---
 
 ## 16.08.2024
 
