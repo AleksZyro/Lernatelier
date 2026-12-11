@@ -2,9 +2,9 @@
 
 ### 11.12.2026
 ich möchte heute:
-1.
-2.
-3.
+1. Andrin und ich refactoren den Code unseres UMR Projekts
+2. Ich prüfe meinen Code vom Projekt CIParity auf bugs/Schwachstellen
+3. Ich arbeite an meinem Projekkt The Last Mile
 
 ### Reflexion
 1.
