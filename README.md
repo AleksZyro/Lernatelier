@@ -7,9 +7,9 @@ ich möchte heute:
 3. Ich arbeite an meinem Projekkt The Last Mile
 
 ### Reflexion
-1.
-2.
-3.
+1. Ziel erreicht
+2. Ziel erreicht
+3. Ziel erreicht
 
 ---
 
