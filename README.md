@@ -1,5 +1,18 @@
 ## Lernatelier ## 
 
+### 11.12.2026
+ich möchte heute:
+1.
+2.
+3.
+
+### Reflexion
+1.
+2.
+3.
+
+---
+
 ### 04.12.2026
 ich möchte heute:
 1. Ich möchte meine 4 Interviewfragen für den Hernn Minnig
