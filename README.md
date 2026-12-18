@@ -1,5 +1,18 @@
 ## Lernatelier ## 
 
+### 18.12.2026
+ich möchte heute:
+1. Ich möchte mit Andrin UMR Core den Alpha Release veröffentlichen
+2. Ich rufe heute 3 Unternehmen telefonisch an um nach einer Praktikumsstelle zu fragen
+3. Ich mlchte mit Andrin die Lizenz vom UMR Core Projekt anzupassen
+
+### Reflexion
+1.
+2.
+3.
+
+---
+
 ### 11.12.2026
 ich möchte heute:
 1. Andrin und ich refactoren den Code unseres UMR Projekts
