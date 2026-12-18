@@ -7,9 +7,9 @@ ich möchte heute:
 3. Ich mlchte mit Andrin die Lizenz vom UMR Core Projekt anzupassen
 
 ### Reflexion
-1.
-2.
-3.
+1. Ziel erreicht
+2. Ziel erreicht
+3. Ziel erreicht
 
 ---
 
